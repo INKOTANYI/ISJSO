@@ -21,6 +21,12 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+// ===============================
+// SPA shell under /app
+// ===============================
+Route::view('/app', 'spa');
+Route::view('/app/{any}', 'spa')->where('any', '.*');
+
 Auth::routes();
 
 // ===============================
